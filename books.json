@@ -1,6 +1,30 @@
 {
  "format": 1,
- "generatedAt": "2026-12-04T07:11:52Z",
+ "generatedAt": "2026-12-04T09:39:32Z",
+ "sections": [
+  {
+   "title": "హదీసు గ్రంథాలు",
+   "books": [
+    "40h",
+    "rs",
+    "bm",
+    "lm",
+    "mm"
+   ]
+  },
+  {
+   "title": "హదీసులు ఆధారం చేసుకొని రాసిన పుస్తకాలు",
+   "books": [
+    "vp",
+    "ss",
+    "pf",
+    "dcp",
+    "hs",
+    "kh",
+    "zm"
+   ]
+  }
+ ],
  "books": [
   {
    "id": "40h",
@@ -12,8 +36,8 @@
     "te"
    ],
    "version": 1,
-   "size": 546589,
-   "sha256": "d6ae00cf92b5fd0728f0757ddd55d68f07ba23891410cb1fa3519a8bd24af222",
+   "size": 476469,
+   "sha256": "86203d098101f162d0b303cd5f473c063fd629c6c0a8e7a35cc8b4e392c0a661",
    "hadith": 42,
    "chapters": 42,
    "site": "https://teluguislam.net/40h/",
@@ -30,30 +54,66 @@
     "en"
    ],
    "version": 1,
-   "size": 9472551,
-   "sha256": "6dbb9392ec51b33a146618de8fa658d10cd4bff8ebebc33db25d5dade32dcf76",
+   "size": 9107746,
+   "sha256": "f8b182b5e6139858c11c8808f1ded6a52b85ab20180879cb7eb626d62d837430",
    "hadith": 1898,
    "chapters": 372,
    "site": "https://teluguislam.net/rs/",
    "titleArabic": "رياض الصالحين"
   },
   {
-   "id": "hs",
-   "title": "హదీసు సుగంధాలు",
-   "subtitle": "150 సహీహ్ హదీసులు – అరబీ, తెలుగు",
+   "id": "bm",
+   "title": "హదీసు మకరందం",
+   "subtitle": "బులూఘ్ అల్ మరామ్",
+   "kind": "hadith",
+   "languages": [
+    "ar",
+    "te",
+    "en"
+   ],
+   "version": 1,
+   "size": 5391494,
+   "sha256": "12cfa30d4caeab7116848feb2ffb6a49e063464726dbd99fa072be094cb559f2",
+   "hadith": 1358,
+   "chapters": 109,
+   "site": "https://teluguislam.net/bm/",
+   "titleArabic": "بلوغ المرام",
+   "cover": "https://teluguislam.net/wp-content/uploads/2026/11/hadeesu-makarandam-bulugh-al-maram-cover-book.jpg"
+  },
+  {
+   "id": "lm",
+   "title": "మహా ప్రవక్త మహితోక్తులు",
+   "subtitle": "అల్-లూలు వల్ మర్జాన్",
+   "kind": "hadith",
+   "languages": [
+    "ar",
+    "te",
+    "en"
+   ],
+   "version": 1,
+   "size": 7836538,
+   "sha256": "75f3fe82749edd446b1835f8b8eb6e6afdd8dd95d1ad59c5c8c6d448beb40b13",
+   "hadith": 1905,
+   "chapters": 56,
+   "site": "https://teluguislam.net/lm/",
+   "titleArabic": "اللؤلؤ والمرجان",
+   "cover": "https://teluguislam.net/wp-content/uploads/2026/11/al-lulu-wal-marjan-maha-pravakta-mahitoktulu-cover.jpg"
+  },
+  {
+   "id": "mm",
+   "title": "మిష్కాతుల్ మసాబీహ్",
    "kind": "hadith",
    "languages": [
     "ar",
     "te"
    ],
    "version": 1,
-   "size": 86147,
-   "sha256": "254c18430832ed74953f53aad724205a52a0ed013c36f3423878ca5c92b219c6",
-   "hadith": 151,
-   "chapters": 12,
-   "site": "https://teluguislam.net/hs/",
-   "titleArabic": "گلدستۂ حدیث",
-   "cover": "https://teluguislam.net/wp-content/uploads/2022/10/hadeesu-sugandhalu.jpg"
+   "size": 19279368,
+   "sha256": "5a54e02678ffef882dc757aee0c33d3971cba2be7b69d76e86502cb52d3cfa0a",
+   "hadith": 6284,
+   "chapters": 294,
+   "site": "https://teluguislam.net/mm/",
+   "titleArabic": "مشكاة المصابيح"
   },
   {
    "id": "vp",
@@ -65,8 +125,8 @@
     "te"
    ],
    "version": 1,
-   "size": 466002,
-   "sha256": "cf1b04992fe31095664613fe1685453ca567fd235fd630348e757a04ce6e4b82",
+   "size": 447663,
+   "sha256": "9b954edf40b0ef2badc9c47d1b4d02196f0bf4688196c080cd820b542e02fbcd",
    "hadith": 91,
    "chapters": 26,
    "site": "https://teluguislam.net/vp/",
@@ -82,8 +142,8 @@
     "te"
    ],
    "version": 1,
-   "size": 166904,
-   "sha256": "a552be84730a242525b13adc65419f5f1fd6362ad0574f2c1108599673b0a534",
+   "size": 159273,
+   "sha256": "419cf6e8a9dcb03ed0130376144eb8687e335362365e5b247dd78116b2f2c322",
    "hadith": 101,
    "chapters": 7,
    "site": "https://teluguislam.net/ss/",
@@ -99,29 +159,13 @@
     "te"
    ],
    "version": 1,
-   "size": 131425,
-   "sha256": "9bc5c33aba82e5d2e565147e489af931b9da3a8da9dffd31ed6e73096d1f1262",
+   "size": 125736,
+   "sha256": "ceb511233b8b6adda502499f6c91379369db66d5c037be47cda9696a4bc879c8",
    "hadith": 85,
    "chapters": 5,
    "site": "https://teluguislam.net/pf/",
    "titleArabic": "أبواب الأجور",
    "cover": "https://teluguislam.net/wp-content/uploads/2011/03/punya-falaalu-doors-to-great-rewards.jpg"
-  },
-  {
-   "id": "kh",
-   "title": "కలామే హిక్మత్",
-   "subtitle": "(వివేక వచనం) – 1",
-   "kind": "lessons",
-   "languages": [
-    "te"
-   ],
-   "version": 1,
-   "size": 428767,
-   "sha256": "e94e607669e1d6be699244f2c1ead378fa2b3479a3c7a1d0c6e740ecfd5fb51b",
-   "hadith": 0,
-   "chapters": 23,
-   "site": "https://teluguislam.net/kh/",
-   "cover": "https://teluguislam.net/wp-content/uploads/2023/12/kalame-hikmat-coverpage.jpg"
   },
   {
    "id": "dcp",
@@ -133,13 +177,47 @@
     "te"
    ],
    "version": 1,
-   "size": 561417,
-   "sha256": "2b8d2f93ca1edd81dd61a09f5949e5cbb802b25a208e7cd5af2b0486c9738a35",
+   "size": 530613,
+   "sha256": "7aed86512eb456671458608c6ebb5f447e94278604bbbf90a5efff6dc35c5afa",
    "hadith": 0,
    "chapters": 94,
    "site": "https://teluguislam.net/dcp/",
    "titleArabic": "الدروس اليومية",
    "cover": "https://teluguislam.net/wp-content/uploads/2026/12/dina-charyala-pathaalu-cover.jpg"
+  },
+  {
+   "id": "hs",
+   "title": "హదీసు సుగంధాలు",
+   "subtitle": "150 సహీహ్ హదీసులు – అరబీ, తెలుగు",
+   "kind": "hadith",
+   "languages": [
+    "ar",
+    "te"
+   ],
+   "version": 1,
+   "size": 75397,
+   "sha256": "d1232df409f613fcd24da2fa0399f46d3a4369ef1f99a8b34de4d8eb1808519d",
+   "hadith": 151,
+   "chapters": 12,
+   "site": "https://teluguislam.net/hs/",
+   "titleArabic": "گلدستۂ حدیث",
+   "cover": "https://teluguislam.net/wp-content/uploads/2022/10/hadeesu-sugandhalu.jpg"
+  },
+  {
+   "id": "kh",
+   "title": "కలామే హిక్మత్",
+   "subtitle": "(వివేక వచనం) – 1",
+   "kind": "lessons",
+   "languages": [
+    "te"
+   ],
+   "version": 1,
+   "size": 416054,
+   "sha256": "f99fa4aaf1447eadf51034e625fb4cd1b625758b6372bb6aa97b5d43625a9abb",
+   "hadith": 0,
+   "chapters": 23,
+   "site": "https://teluguislam.net/kh/",
+   "cover": "https://teluguislam.net/wp-content/uploads/2023/12/kalame-hikmat-coverpage.jpg"
   },
   {
    "id": "zm",
@@ -151,8 +229,8 @@
     "te"
    ],
    "version": 1,
-   "size": 358032,
-   "sha256": "27d38187f6eb442796a1a0318eb5bee1e5b7cce948a9547a99797749af411e3f",
+   "size": 340500,
+   "sha256": "d50cba6f41a99ec0a74bcb9f47afb5677bb2aeb4f6a8c30512d3838a63392544",
    "hadith": 0,
    "chapters": 21,
    "site": "https://teluguislam.net/zm/"
