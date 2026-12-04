@@ -1,0 +1,161 @@
+{
+ "format": 1,
+ "generatedAt": "2026-12-04T07:11:52Z",
+ "books": [
+  {
+   "id": "40h",
+   "title": "40 హదీసుల సమాహారం",
+   "subtitle": "అల్ అర్బయీన్ అన్ నవవియ్యహ్",
+   "kind": "hadith",
+   "languages": [
+    "ar",
+    "te"
+   ],
+   "version": 1,
+   "size": 546589,
+   "sha256": "d6ae00cf92b5fd0728f0757ddd55d68f07ba23891410cb1fa3519a8bd24af222",
+   "hadith": 42,
+   "chapters": 42,
+   "site": "https://teluguislam.net/40h/",
+   "titleArabic": "الأربعين النووية"
+  },
+  {
+   "id": "rs",
+   "title": "హదీసు కిరణాలు",
+   "subtitle": "రియాదుస్ సాలిహీన్",
+   "kind": "hadith",
+   "languages": [
+    "ar",
+    "te",
+    "en"
+   ],
+   "version": 1,
+   "size": 9472551,
+   "sha256": "6dbb9392ec51b33a146618de8fa658d10cd4bff8ebebc33db25d5dade32dcf76",
+   "hadith": 1898,
+   "chapters": 372,
+   "site": "https://teluguislam.net/rs/",
+   "titleArabic": "رياض الصالحين"
+  },
+  {
+   "id": "hs",
+   "title": "హదీసు సుగంధాలు",
+   "subtitle": "150 సహీహ్ హదీసులు – అరబీ, తెలుగు",
+   "kind": "hadith",
+   "languages": [
+    "ar",
+    "te"
+   ],
+   "version": 1,
+   "size": 86147,
+   "sha256": "254c18430832ed74953f53aad724205a52a0ed013c36f3423878ca5c92b219c6",
+   "hadith": 151,
+   "chapters": 12,
+   "site": "https://teluguislam.net/hs/",
+   "titleArabic": "گلدستۂ حدیث",
+   "cover": "https://teluguislam.net/wp-content/uploads/2022/10/hadeesu-sugandhalu.jpg"
+  },
+  {
+   "id": "vp",
+   "title": "విశ్వాస పాఠాలు",
+   "subtitle": "విశ్వాసానికి సంబంధించిన 91 హదీసులు",
+   "kind": "hadith",
+   "languages": [
+    "ar",
+    "te"
+   ],
+   "version": 1,
+   "size": 466002,
+   "sha256": "cf1b04992fe31095664613fe1685453ca567fd235fd630348e757a04ce6e4b82",
+   "hadith": 91,
+   "chapters": 26,
+   "site": "https://teluguislam.net/vp/",
+   "titleArabic": "دروس في العقيدة"
+  },
+  {
+   "id": "ss",
+   "title": "శత సంప్రదాయాలు (100 సునన్)",
+   "subtitle": "ప్రవక్త ﷺ యొక్క 100 సున్నతులు – సహీహ్ హదీసుల నుండి",
+   "kind": "hadith",
+   "languages": [
+    "ar",
+    "te"
+   ],
+   "version": 1,
+   "size": 166904,
+   "sha256": "a552be84730a242525b13adc65419f5f1fd6362ad0574f2c1108599673b0a534",
+   "hadith": 101,
+   "chapters": 7,
+   "site": "https://teluguislam.net/ss/",
+   "cover": "https://teluguislam.net/wp-content/uploads/2010/10/100-sunan-sata-sampradayaalu.png"
+  },
+  {
+   "id": "pf",
+   "title": "పుణ్య ఫలాలు",
+   "subtitle": "Great Rewards of certain acts of worship in Islam",
+   "kind": "hadith",
+   "languages": [
+    "ar",
+    "te"
+   ],
+   "version": 1,
+   "size": 131425,
+   "sha256": "9bc5c33aba82e5d2e565147e489af931b9da3a8da9dffd31ed6e73096d1f1262",
+   "hadith": 85,
+   "chapters": 5,
+   "site": "https://teluguislam.net/pf/",
+   "titleArabic": "أبواب الأجور",
+   "cover": "https://teluguislam.net/wp-content/uploads/2011/03/punya-falaalu-doors-to-great-rewards.jpg"
+  },
+  {
+   "id": "kh",
+   "title": "కలామే హిక్మత్",
+   "subtitle": "(వివేక వచనం) – 1",
+   "kind": "lessons",
+   "languages": [
+    "te"
+   ],
+   "version": 1,
+   "size": 428767,
+   "sha256": "e94e607669e1d6be699244f2c1ead378fa2b3479a3c7a1d0c6e740ecfd5fb51b",
+   "hadith": 0,
+   "chapters": 23,
+   "site": "https://teluguislam.net/kh/",
+   "cover": "https://teluguislam.net/wp-content/uploads/2023/12/kalame-hikmat-coverpage.jpg"
+  },
+  {
+   "id": "dcp",
+   "title": "దిన చర్యల పాఠాలు",
+   "subtitle": "94 పాఠాలు · అరబీ మూలం, తెలుగు అనువాదం, విశేషాలు",
+   "kind": "lessons",
+   "languages": [
+    "ar",
+    "te"
+   ],
+   "version": 1,
+   "size": 561417,
+   "sha256": "2b8d2f93ca1edd81dd61a09f5949e5cbb802b25a208e7cd5af2b0486c9738a35",
+   "hadith": 0,
+   "chapters": 94,
+   "site": "https://teluguislam.net/dcp/",
+   "titleArabic": "الدروس اليومية",
+   "cover": "https://teluguislam.net/wp-content/uploads/2026/12/dina-charyala-pathaalu-cover.jpg"
+  },
+  {
+   "id": "zm",
+   "title": "ప్రవక్త ﷺ ఆదర్శవంతమైన జీవితంలోని 30 అంశాలు",
+   "subtitle": "ఇమాం ఇబ్నుల్ ఖయ్యిం గారి జాదుల్ మఆద్ లో నుండి",
+   "kind": "lessons",
+   "languages": [
+    "ar",
+    "te"
+   ],
+   "version": 1,
+   "size": 358032,
+   "sha256": "27d38187f6eb442796a1a0318eb5bee1e5b7cce948a9547a99797749af411e3f",
+   "hadith": 0,
+   "chapters": 21,
+   "site": "https://teluguislam.net/zm/"
+  }
+ ]
+}
