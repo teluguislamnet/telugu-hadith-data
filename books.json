@@ -1,6 +1,6 @@
 {
  "format": 1,
- "generatedAt": "2026-12-04T09:39:32Z",
+ "generatedAt": "2026-12-07T10:33:07Z",
  "sections": [
   {
    "title": "హదీసు గ్రంథాలు",
@@ -9,7 +9,8 @@
     "rs",
     "bm",
     "lm",
-    "mm"
+    "mm",
+    "hadeethenc"
    ]
   },
   {
@@ -71,9 +72,9 @@
     "te",
     "en"
    ],
-   "version": 1,
-   "size": 5391494,
-   "sha256": "12cfa30d4caeab7116848feb2ffb6a49e063464726dbd99fa072be094cb559f2",
+   "version": 6,
+   "size": 5434557,
+   "sha256": "fb194d5091de237cd24b02dc554174a36b97220b04ee5b144cc0d741d122741d",
    "hadith": 1358,
    "chapters": 109,
    "site": "https://teluguislam.net/bm/",
@@ -116,6 +117,24 @@
    "titleArabic": "مشكاة المصابيح"
   },
   {
+   "id": "hadeethenc",
+   "title": "అనువదించబడిన ప్రవక్త హదీథుల ఎన్'సైక్లోపీడియా",
+   "subtitle": "HadeethEnc.com",
+   "kind": "hadith",
+   "languages": [
+    "ar",
+    "te",
+    "en"
+   ],
+   "version": 1,
+   "size": 8466367,
+   "sha256": "a4b38865e6224d392ac26bc04332848a2c244d5fb005835dce28282285fb6bca",
+   "hadith": 854,
+   "chapters": 244,
+   "site": "https://hadeethenc.com/te/",
+   "titleArabic": "موسوعة الأحاديث النبوية المترجمة"
+  },
+  {
    "id": "vp",
    "title": "విశ్వాస పాఠాలు",
    "subtitle": "విశ్వాసానికి సంబంధించిన 91 హదీసులు",
@@ -124,9 +143,9 @@
     "ar",
     "te"
    ],
-   "version": 1,
-   "size": 447663,
-   "sha256": "9b954edf40b0ef2badc9c47d1b4d02196f0bf4688196c080cd820b542e02fbcd",
+   "version": 2,
+   "size": 447671,
+   "sha256": "02b8ab8eff531df6382f17f8e4c65d1db476da9e75144a6579b93302d0a5461a",
    "hadith": 91,
    "chapters": 26,
    "site": "https://teluguislam.net/vp/",
@@ -141,9 +160,9 @@
     "ar",
     "te"
    ],
-   "version": 1,
-   "size": 159273,
-   "sha256": "419cf6e8a9dcb03ed0130376144eb8687e335362365e5b247dd78116b2f2c322",
+   "version": 2,
+   "size": 159533,
+   "sha256": "af5b52b5b7727c723fabe7865110ed7952f80119b5047ed18ec9159fd1af9b2a",
    "hadith": 101,
    "chapters": 7,
    "site": "https://teluguislam.net/ss/",
@@ -158,9 +177,9 @@
     "ar",
     "te"
    ],
-   "version": 1,
-   "size": 125736,
-   "sha256": "ceb511233b8b6adda502499f6c91379369db66d5c037be47cda9696a4bc879c8",
+   "version": 2,
+   "size": 125652,
+   "sha256": "fee998095772d7f263399b87de332fa41867b1e8b64b361ff163cdbd1b5f3fb2",
    "hadith": 85,
    "chapters": 5,
    "site": "https://teluguislam.net/pf/",
@@ -176,9 +195,9 @@
     "ar",
     "te"
    ],
-   "version": 1,
-   "size": 530613,
-   "sha256": "7aed86512eb456671458608c6ebb5f447e94278604bbbf90a5efff6dc35c5afa",
+   "version": 2,
+   "size": 530651,
+   "sha256": "b7c5ca25d421008396bbffd2f2b8e48cc1b06c7dd276bb57e383e527a795d551",
    "hadith": 0,
    "chapters": 94,
    "site": "https://teluguislam.net/dcp/",

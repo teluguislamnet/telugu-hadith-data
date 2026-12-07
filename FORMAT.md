@@ -3,7 +3,8 @@
 One file per book: `app/data/<id>/book.json`, plus `book-version.json` (`id, format, version, generatedAt, size, sha256`), as in the
 dua app's data repo. Made by `python3 tools/app/export.py --book <id> --version N` (bump N on every change); checked by
 `python3 tools/app/validate.py <id>` (run by the exporter too). Each book has an adapter `tools/app/book_<id>.py` that reuses the
-book's own page code or parses its built page markup, so **the app shows exactly the website text**. Text files of the print are
+book's own page code or parses its built page markup, so **the app shows exactly the website text** (hadeethenc: exactly
+HadeethEnc's text). Text files of the print are
 never edited.
 
 | id | book | kind | items |
@@ -20,6 +21,7 @@ never edited.
 | kh | కలామే హిక్మత్ | lessons | 23 chapters |
 | dcp | దిన చర్యల పాఠాలు | lessons | 94 lessons |
 | zm | జాదుల్ మఆద్ – 30 అంశాలు | lessons | 21 parts, videos |
+| hadeethenc | అనువదించబడిన ప్రవక్త హదీథుల ఎన్'సైక్లోపీడియా (HadeethEnc.com) | hadith | synced, not typed: 854 (te v1.29.0) in 244 chapters in 7 sections, with English; bundled (user, 2026-12-07); `sourceVersion` = their te/en versions; text unchanged (books/hadeethenc/README.md) |
 
 ## Text
 Plain strings. `**…**` = bold, `\n` = line break, `[n]` = footnote marker (the item's footnote n). Honorifics as on the site
