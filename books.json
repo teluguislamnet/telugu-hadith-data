@@ -1,6 +1,6 @@
 {
  "format": 1,
- "generatedAt": "2026-12-07T18:18:12Z",
+ "generatedAt": "2026-12-07T18:19:59Z",
  "sections": [
   {
    "title": "హదీసు గ్రంథాలు",
@@ -125,12 +125,12 @@
     "te",
     "en"
    ],
-   "version": 4,
-   "size": 8553783,
-   "sha256": "6da40bc2b539236e302cac62c1d5d7fca5e7267e9dfcd6b710a5e3186e08b2ba",
+   "version": 5,
+   "size": 8531169,
+   "sha256": "76c791016625d45755292667a27b898cdf5c0a9370a63d292e74d57a2f6f6177",
    "hadith": 854,
    "chapters": 59,
-   "site": "https://hadeethenc.com/te/",
+   "site": "https://teluguislam.net/hadeethenc/",
    "titleArabic": "موسوعة الأحاديث النبوية المترجمة"
   },
   {
